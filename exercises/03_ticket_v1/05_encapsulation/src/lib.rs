@@ -29,11 +29,15 @@ pub mod ticket {
                 status,
             }
         }
-
-        // TODO: Add three public methods to the `Ticket` struct:
-        //  - `title` that returns the `title` field.
-        //  - `description` that returns the `description` field.
-        //  - `status` that returns the `status` field.
+        pub fn title(&self) -> &str {
+            return &self.title;
+        }
+        pub fn description(&self) -> &str {
+            return &self.description;
+        }
+        pub fn status(&self) -> &str {
+            return &self.status;
+        }
     }
 }
 
